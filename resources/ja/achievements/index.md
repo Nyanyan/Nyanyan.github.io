@@ -4,6 +4,7 @@
 
 | 年月日 | 名称 |
 | --- | --- |
+| 2026-11-29 | [第62回新潟オセロチャレンジカップ 全勝優勝](https://www.othello.gr.jp/competition_result/71658) |
 | 2026-09-29 | [筑波大学デザイン学学位プログラム](https://www.geijutsu.tsukuba.ac.jp/dpd/)M2修了研究中間発表会 クリエイティビティ賞 |
 | 2026-09-25 | [日本デザイン学会第73回春期研究発表大会グッドプレゼンテーション賞](https://jssd.jp/12283) |
 | 2026-06-27 | オセロAI大会 3位 @[Generic Game Server](https://skatgame.net/mburo/ggs/) |

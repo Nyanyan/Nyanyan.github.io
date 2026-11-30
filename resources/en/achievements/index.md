@@ -4,6 +4,7 @@
 
 | Date | Achievement |
 | --- | --- |
+| 2026-11-29 | [Undefeated Champion, 62nd Niigata Othello Challenge Cup](https://www.othello.gr.jp/competition_result/71658) |
 | 2026-09-29 | Creativity Award, Graduation Research Interim Presentation, [University of Tsukuba Master's Program in Design](https://www.geijutsu.tsukuba.ac.jp/dpd/) |
 | 2026-09-25 | [Good Presentation Award, The 73rd Annual Conference, JSSD](https://jssd.jp/12283) |
 | 2026-06-27 | Othello AI Tournament 3rd Place @[Generic Game Server](https://skatgame.net/mburo/ggs/) |
