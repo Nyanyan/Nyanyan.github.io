@@ -29,6 +29,7 @@ None
 
 ## Peer-Reviewed Domestic Conference Papers
 
+- <u>Takuto Yamana</u>, and Junichi Hoshino: Strength Adjustment by Blending a Policy Network and an Existing Othello AI While Maintaining Move-Matching Accuracy with Human Game Records, Proceedings of Game Programming Workshop, Vol. 2026, pp.17-24 (2026)
 - <u>Takuto Yamana</u>, and Junichi Hoshino: [Development and Evaluation of an Othello Explanation System using Othello AI and LLM](https://ipsj.ixsq.nii.ac.jp/records/2005511), Proceedings of Game Programming Workshop, Vol. 2025, pp.104-111 (2025-11-07) {Received the **[Game Programming Workshop Best Poster Award](https://www.gi-ipsj.org/gpw/award.html)**}
 
 
